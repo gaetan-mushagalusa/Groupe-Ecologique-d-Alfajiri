@@ -1,0 +1,25 @@
+SITE WEB — G.E.A (Groupe Écologique d'Alfajiri)
+=============================================
+
+CONTENU
+- index.html          : page unique (tout le site)
+- assets/css/         : feuille de style
+- assets/js/          : animations et interactions
+- assets/img/         : photos et logo optimisés pour le web
+- assets/docs/        : PDF téléchargeables (livre écologique, termes de référence, partenariat)
+
+TESTER EN LOCAL
+1. Double-cliquer sur index.html, OU
+2. Lancer un serveur local :  python -m http.server 8000
+   puis ouvrir http://localhost:8000
+
+HÉBERGEMENT (gratuit et simple)
+- Netlify : https://app.netlify.com/drop → glisser-déposer ce dossier
+- GitHub Pages : créer un repo, pousser ce dossier, activer Pages
+- InfinityFree / AwardSpace : hébergement PHP/HTML classique
+- Le site est 100 % statique : aucun backend ni base de données requis.
+
+PERSONNALISATION
+- Modifier le texte directement dans index.html
+- Changer les couleurs dans assets/css/style.css (variables en haut du fichier : --green-*, --leaf, etc.)
+- Remplacer les photos dans assets/img/ en gardant les mêmes noms de fichiers
